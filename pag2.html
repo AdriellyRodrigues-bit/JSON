@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON VALUES</title>
+    <link rel="stylesheet" href="..\style.css">
+    <link rel="stylesheet" href="styleValues.css">
+</head>
+<body>
+    <header><h1>JSON Values</h1></header> <!--cabeçalho, logo, marca-->
+ 
+    <nav> <!--barra de navegação, aonde tem links-->
+        <ul>
+            <li><a href="..\index.html">Home</a></li>
+            <li><a href="..\JSON.Syntax/pag1.html">JSON Syntax</a></li>
+            <li><a href="..\JSON.Values/pag2.html">JSON Values</a></li>
+            <li><a href="..\JSON.Parse/pag3.html">JSON Parse</a></li>
+            <li><a href="..\JSON.Stringify/pag4.html">JSON Stringify</a></li>
+        </ul>
+    </nav><!--fim da nav-->
+ 
+    <div class="container"><!-- contém o aside e o main-->
+         <main>
+            <h3>JSON Values</h3>
+           
+ 
+            <p>Em JSON, os valores devem ser de um dos seguintes tipos de dados</p>
+             <style>
+    table {
+      width: 100%;
+      max-width: 700px;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      border: 1px solid #dddddd;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+    }
+    /* Deixa a primeira coluna com largura proporcional à imagem */
+    th:first-child, td:first-child {
+      width: 38%;
+    }
+    /* Cor de fundo cinza nas linhas ímpares (incluindo o cabeçalho) */
+    tr:nth-child(odd) {
+      background-color: #EAEAEA;
+    }
+    /* Cor de fundo branca nas linhas pares */
+    tr:nth-child(even) {
+      background-color: #ffffff;
+    }
+  </style>
+  <table>
+    <tr>
+      <th>Type</th>
+      <th>Example</th>
+    </tr>
+    <tr>
+      <td>String</td>
+      <td>"John"</td>
+    </tr>
+    <tr>
+      <td>Number</td>
+      <td>30</td>
+    </tr>
+    <tr>
+      <td>Object</td>
+      <td>{"name":"John"}</td>
+    </tr>
+    <tr>
+      <td>Array</td>
+      <td>["red","green"]</td>
+    </tr>
+    <tr>
+      <td>Boolean</td>
+      <td>true</td>
+    </tr>
+    <tr>
+      <td>Null</td>
+      <td>null</td>
+    </tr>
+  </table>
+  <br>
+  <img src="img_json_value.jpg">
+
+  <h3>JSON Objects</h3>
+  <p>Um objeto JSON é delimitado por chaves { }.</p>
+  <p>Um objeto JSON contém zero ou mais propriedades </p>
+  <h3>Exemplo</h3>
+  <style>
+  .code-box {
+    background-color: #ffffff;
+    border: 1px solid #e7e9eb;
+    border-left: 4px solid #04AA6D;
+    padding: 15px 20px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #000000;
+    margin: 20px 0;
+  }
+
+  .indent {
+    padding-left: 20px;
+  }
+
+  .string {
+    color: #22863a; /* Verde para textos entre aspas */
+  }
+
+  .number {
+    color: #905; /* Vinho para o número 30 */
+  }
+</style>
+<div class="code-box">
+  {<br>
+  <div class="indent">
+    <span class="string">"name"</span>: <span class="string">"John"</span>,<br>
+    <span class="string">"age"</span>: <span class="number">30</span>,<br>
+    <span class="string">"city"</span>: <span class="string">"New York"</span>
+  </div>
+  }
+</div>
+<p>As propriedades são representadas por pares nome/valor.</p>
+<p>Os nomes devem ser sequências de caracteres entre aspas duplas.</p>
+<p>Os valores podem ser qualquer valor JSON válido :</p>
+<table>
+  <thead>
+    <tr>
+      <th>Digite</th>
+      <th>Descrição</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>String</td>
+      <td>Uma sequência de caracteres entre aspas duplas</td>
+    </tr>
+    <tr>
+      <td>Número</td>
+      <td>Um número inteiro ou de ponto flutuante</td>
+    </tr>
+    <tr>
+      <td>Booleano</td>
+      <td>Os valores literais verdadeiro ou falso</td>
+    </tr>
+    <tr>
+      <td>Nulo</td>
+      <td>O valor literal nulo indica a ausência de um valor.</td>
+    </tr>
+    <tr>
+      <td>Matriz</td>
+      <td>Uma lista de valores entre colchetes</td>
+    </tr>
+    <tr>
+      <td>Objeto</td>
+      <td>Uma coleção de pares chave/valor delimitados por chaves.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Os valores das propriedades podem ser objetos</p>
+<h3>Exemplo</h3>
+<style>
+  .example-container {
+    background-color: #e7e9eb;
+    padding: 15px 20px 20px 20px;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 20px 0;
+  }
+
+  .example-title {
+    font-size: 24px;
+    margin: 0 0 15px 0;
+    font-weight: 400;
+    color: #000000;
+  }
+
+  .code-box {
+    background-color: #ffffff;
+    border-left: 4px solid #04AA6D;
+    padding: 12px 16px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #000000;
+  }
+
+  .string {
+    color: #22863a; /* Verde para textos entre aspas */
+  }
+
+  .number {
+    color: #905; /* Vinho para o número 30 */
+  }
+</style>
+<div class="example-container">
+  <h3 class="example-title">Exemplo</h3>
+  <div class="code-box">
+    {<br>
+    <span class="string">"employee"</span>:{<span class="string">"name"</span>:<span class="string">"John"</span>, <span class="string">"age"</span>:<span class="number">30</span>, <span class="string">"city"</span>:<span class="string">"New York"</span>}<br>
+    }
+  </div>
+</div>
+<p>Os valores das propriedades podem ser matrizes</p>
+<h3>Exemplo</h3>
+
+<style>
+  .example-container {
+    background-color: #e7e9eb;
+    padding: 15px 20px 20px 20px;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 20px 0;
+  }
+
+  .example-title {
+    font-size: 24px;
+    margin: 0 0 15px 0;
+    font-weight: 400;
+    color: #000000;
+  }
+
+  .code-box {
+    background-color: #ffffff;
+    border-left: 4px solid #04AA6D;
+    padding: 12px 16px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #000000;
+  }
+
+  .string {
+    color: #22863a; /* Verde para textos entre aspas */
+  }
+</style>
+<div class="example-container">
+  <h3 class="example-title">Exemplo</h3>
+  <div class="code-box">
+    {<br>
+    <span class="string">"employees"</span>:[<span class="string">"John"</span>, <span class="string">"Anna"</span>, <span class="string">"Peter"</span>]<br>
+    }
+  </div>
+</div>
+
+Saiba mais em <a href="https://www.w3schools.com/js/js_json_datatypes.asp">Tecnoblog</a>
+        </main>
+    </div>
+   
+</body>
+</html>

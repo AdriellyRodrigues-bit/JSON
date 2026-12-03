@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON PARSE</title>
+    <link rel="stylesheet" href="..\style.css">
+    <link rel="stylesheet" href="styleParse.css">
+</head>
+<body>
+    <header><h1>JSON Parse</h1></header> <!--cabeçalho, logo, marca-->
+ 
+    <nav> <!--barra de navegação, aonde tem links-->
+        <ul>
+            <li><a href="..\index.html">Home</a></li>
+            <li><a href="..\JSON.Syntax/pag1.html">JSON Syntax</a></li>
+            <li><a href="..\JSON.Values/pag2.html">JSON Values</a></li>
+            <li><a href="..\JSON.Parse/pag3.html">JSON Parse</a></li>
+            <li><a href="..\JSON.Stringify/pag4.html">JSON Stringify</a></li>
+        </ul>
+    </nav><!--fim da nav-->
+ 
+    <div class="container"><!-- contém o aside e o main-->
+         <main>
+            <h3>JSON Parse</h3>
+           
+          <h3>O método JSON.parse()</h3>
+          <p>O método JSON.parse() converte texto JSON em um valor JavaScript.</p>
+          <p>Após a análise, o valor pode ser usado como qualquer outro valor JavaScript.</p>
+
+          <h3>JSON é texto</h3>
+          <p>JSON.parse() converte texto JSON em um valor JavaScript</p>
+          <h3>Sintaxe</h3>
+          <p>JSON.parse(text, reviver)</p>
+<style>
+  table {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    border: 1px solid #dddddd;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 12px 15px;
+    border-bottom: 1px solid #dddddd;
+  }
+
+  /* Cabeçalho cinza */
+  thead tr {
+    background-color: #e7e9eb;
+    color: #000000;
+  }
+
+  /* Linhas alternadas (efeito zebra) */
+  tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: #f1f1f1;
+  }
+</style>
+ <table>
+  <thead>
+    <tr>
+      <th>Parameter</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>text</td>
+      <td>The JSON text to parse.</td>
+    </tr>
+    <tr>
+      <td>reviver</td>
+      <td>An optional function that transforms parsed values.</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Analisando um objeto JSON</h3>
+<p>Converter um texto JSON em um objeto JavaScript.</p>
+<h3>Exemplo</h3>
+<style>
+  .code-box {
+    background-color: #f1f1f1;
+    border-left: 4px solid #04AA6D;
+    padding: 15px 20px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #000000;
+    margin: 20px 0;
+  }
+
+  .keyword {
+    color: #005cc5; /* Azul para 'const' e 'let' */
+  }
+
+  .string {
+    color: #22863a; /* Verde para textos entre aspas */
+  }
+
+  .number {
+    color: #b31d28; /* Vermelho/vinho para o número 0 */
+  }
+</style>
+<div class="code-box">
+  <span class="keyword">const</span> text = <span class="string">'["Ford","Volvo","BMW"]'</span>;<br><br>
+  <span class="keyword">const</span> cars = JSON.parse(text);<br><br>
+  <span class="keyword">let</span> name = cars[<span class="number">0</span>];
+</div>
+<h3>Analisando outros valores JSON</h3>
+<p>JSON.parse() pode analisar qualquer valor JSON válido.</p>
+<style>
+  table {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    border: 1px solid #dddddd;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 12px 15px;
+    border-bottom: 1px solid #dddddd;
+  }
+
+  /* Cabeçalho cinza */
+  thead tr {
+    background-color: #e7e9eb;
+    color: #000000;
+  }
+
+  /* Linhas alternadas (efeito zebra) */
+  tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: #f1f1f1;
+  }
+</style>
+</head>
+<body>
+
+<table>
+  <thead>
+    <tr>
+      <th>JSON Text</th>
+      <th>JavaScript Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>"John"</td>
+      <td>String</td>
+    </tr>
+    <tr>
+      <td>42</td>
+      <td>Number</td>
+    </tr>
+    <tr>
+      <td>true</td>
+      <td>Boolean</td>
+    </tr>
+    <tr>
+      <td>null</td>
+      <td>null</td>
+    </tr>
+    <tr>
+      <td>[1,2,3]</td>
+      <td>Array</td>
+    </tr>
+    <tr>
+      <td>{"x":1}</td>
+      <td>Object</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Exemplo</h3>
+<p>Converta qualquer texto JSON em um valor JavaScript.</p>
+
+<style>
+  .code-box {
+    background-color: #f1f1f1;
+    border-left: 4px solid #04AA6D;
+    padding: 15px 20px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #000000;
+    margin: 20px 0;
+  }
+
+  .keyword {
+    color: #005cc5; /* Azul para 'let' */
+  }
+
+  .string {
+    color: #22863a; /* Verde para textos entre aspas */
+  }
+</style>
+
+<div class="code-box">
+  <span class="keyword">let</span> value;<br><br>
+  value = JSON.parse(<span class="string">'"John"'</span>);<br>
+  value = JSON.parse(<span class="string">'42'</span>);<br>
+  value = JSON.parse(<span class="string">'true'</span>);<br>
+  value = JSON.parse(<span class="string">'null'</span>);
+</div>
+<h3>Uso comum de JSON</h3>
+<p>Um uso comum do JSON é a troca de dados com um servidor web.</p>
+<p>Ao receber dados de um servidor web, os dados são uma string:</p>
+<style>
+  .code-box {
+    background-color: #f1f1f1;
+    border-left: 4px solid #04AA6D;
+    padding: 15px 20px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #000000;
+    margin: 20px 0;
+  }
+
+  .string {
+    color: #22863a; /* Verde para a string inteira */
+  }
+</style>
+<div class="code-box">
+  <span class="string">'{"name":"John", "age":30, "city":"New York"}'</span>
+</div>
+<p>Use JSON.parse() para converter uma string de texto em um objeto JavaScript:</p>
+<style>
+  .code-box {
+    background-color: #f1f1f1;
+    border-left: 4px solid #04AA6D;
+    padding: 15px 20px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #000000;
+    margin: 20px 0;
+  }
+
+  .keyword {
+    color: #005cc5; /* Azul para 'const' */
+  }
+
+  .string {
+    color: #22863a; /* Verde para o texto entre aspas */
+  }
+</style>
+<div class="code-box">
+  <span class="keyword">const</span> text = <span class="string">'{"name":"John", "age":30, "city":"New York"}'</span>;<br>
+  <span class="keyword">const</span> person = JSON.parse(text);
+</div>
+<p>Utilize os dados do objeto na sua página:</p>
+<h3>Exemplo</h3>
+<style>
+  .code-box {
+    background-color: #f1f1f1;
+    border-left: 4px solid #04AA6D;
+    padding: 15px 20px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #000000;
+    margin: 20px 0;
+  }
+
+  .tag {
+    color: #800000; /* Vinho para tags HTML */
+  }
+
+  .attr {
+    color: #ff0000; /* Vermelho para o atributo 'id' */
+  }
+
+  .string {
+    color: #0000ff; /* Azul para o valor do atributo */
+  }
+
+  .js-string {
+    color: #22863a; /* Verde para texto dentro do JS */
+  }
+
+  .comment {
+    color: #708090; /* Cinza para o comentário */
+  }
+</style>
+<div class="code-box">
+  <span class="tag">&lt;p</span> <span class="attr">id=</span><span class="string">"demo"</span><span class="tag">&gt;&lt;/p&gt;</span><br><br>
+  <span class="tag">&lt;script&gt;</span><br>
+  <span class="comment">// Display it in your HTML page</span><br>
+  document.getElementById(<span class="js-string">"demo"</span>).innerHTML = person.name;<br>
+  <span class="tag">&lt;/script&gt;</span>
+</div>
+
+Saiba mais em <a href="https://www.w3schools.com/js/js_json_parse.asp">Tecnoblog</a>
+
+        </main>
+    </div>
+   
+</body>
+</html>

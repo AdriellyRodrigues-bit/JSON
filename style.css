@@ -1,0 +1,106 @@
+* {
+nav li{
+    margin:0; /*reseta os estilos padroes do navegador*/
+    padding:0; /*reseta os estilos padroes do navegador*/
+    box-sizing: border-box;/*siginifica que a larg e altura dos elementos que incluem padding e border, evitando que ultapassem o tamanho*/
+}
+ 
+body{
+    display: flex;/*ocupa o espaco disponivel*/
+    flex-direction:column;/*por padao e linha, ou seja, um do lado do outro. Mudamos para linha coluna, um embaixo do outro*/
+    max-width: 1200px;
+    width:100%;
+    min-height: 100vh;
+    margin:0 auto;
+}
+header{
+    background-color: rgb(63, 30, 102);
+    color: beige;
+    text-align: center;
+    padding: 20px;
+    /*leia: https://www.dio.me/articles/quando-usar-pixel-rem-vw-vh-e-em-medidas-web*/
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    /*clamp(mínimo, ideal, máximo)*/
+}
+nav{
+    background-color:rgb(115, 56, 170);
+    padding: 20px;
+}
+nav ul{
+list-style: none;
+padding: 0;
+margin: 0;
+display: flex;
+justify-content: center;
+}
+nav li{
+    margin:0 15px;/*espaçamento entre os links. Obs: margin CIMAEMBAIXO ESQUERDADIREITA*/
+}
+nav a{
+    color: rgb(223, 222, 219);
+    text-decoration: none;
+    font-size: clamp(1rem, 4vw, 1.8rem);
+}
+.container{
+    display: flex;
+    flex:1;
+   
+}
+aside{
+    flex:1; /*ocupa 1 parte*/
+    background-color: rgb(158, 157, 157);
+    color: aliceblue;
+    padding: 20px;
+}
+main{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    flex:7; /*ocupa 5 partes*/
+    padding: 20px;
+  font-size: clamp(1.3rem, 4vw, 1.6rem);
+}
+footer{
+    background-color: rgb(45, 27, 85);
+    color: aliceblue;
+    text-align:center;
+    padding: 10px;
+    font-size: clamp(o,7rem, 2vw, 1rem);
+}
+/*abaixo regras para telas menores que 768px*/
+@media(max-width:768px){
+    body{
+        width: 100%;
+        padding: 0 10px;
+        background-color: black;
+    }
+    .container{
+        flex-direction: column;
+    }
+    aside{
+        order:2;
+    }
+    main{
+        order:1;
+    }
+    nav{
+        column-count: 2;
+    }
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+    nav li{
+        margin: 1.5px 0;
+    }
+}
+/*Lateral na direita somente nas biografias*/
+ 
+.bio{
+    flex-direction: row-reverse;
+}
+/*tamanho da foto*/
+aside img{
+    width: 150px;
+    height: auto;
+} 
+}

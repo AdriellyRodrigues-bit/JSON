@@ -1,0 +1,32 @@
+header {
+    background: #533188 !important; 
+    color: rgb(18, 2, 2) !important;
+    font-size:larger !important;
+}
+footer{
+    background-color: #b18dd6 !important;
+}
+main{
+    background-color: #ffffff;
+    font-size: large;
+}
+aside{
+    text-align: center;
+}
+
+#bill{
+    width: 90%;    
+}
+
+@media (max-width: 768px) {
+
+    aside {
+        order: 1 !important; /* opcional:  joga para cima */
+    }
+
+    main {
+        order: 2;
+    }
+  
+   
+}

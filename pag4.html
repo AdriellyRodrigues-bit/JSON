@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON STRINGIFY</title>
+    <link rel="stylesheet" href="..\style.css">
+    <link rel="stylesheet" href="styleStringify.css">
+</head>
+<body>
+    <header><h1>JSON Stringify</h1></header> <!--cabeçalho, logo, marca-->
+ 
+    <nav> <!--barra de navegação, aonde tem links-->
+        <ul>
+            <li><a href="..\index.html">Home</a></li>
+            <li><a href="..\JSON.Syntax/pag1.html">JSON Syntax</a></li>
+            <li><a href="..\JSON.Values/pag2.html">JSON Values</a></li>
+            <li><a href="..\JSON.Parse/pag3.html">JSON Parse</a></li>
+            <li><a href="..\JSON.Stringify/pag4.html">JSON Stringify</a></li>
+        </ul>
+    </nav><!--fim da nav-->
+ 
+    <div class="container"><!-- contém o aside e o main-->
+         <main>
+            <h3>JSON Stringify</h3>
+            <h3>O método JSON.stringify()</h3>
+            <p>O método JSON.stringify() converte um valor JavaScript em texto JSON.</p>
+            <p>As variáveis ​​JavaScript devem ser convertidas em texto simples antes de poderem ser usadas:</p>
+            <p>Enviado para um servidor via HTTP</p>
+            <p>Transmitido entre aplicativos</p>
+            <p>Armazenado em um arquivo de texto</p>
+            <h3>Observação</h3>
+            <p>O método JSON.stringify() retorna uma string de texto.</p>
+            <h3>Sintaxe</h3>
+            <style>
+  .code-box {
+    background-color: #f1f1f1;
+    border-left: 4px solid #04AA6D;
+    padding: 15px 20px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #000000;
+    margin: 20px 0;
+  }
+</style>
+<div class="code-box">
+  JSON.stringify(value, replacer, space)
+</div>
+<style>
+  table {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    border: 1px solid #dddddd;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 12px 15px;
+    border-bottom: 1px solid #dddddd;
+  }
+
+  /* Cabeçalho cinza */
+  thead tr {
+    background-color: #e7e9eb;
+    color: #000000;
+  }
+
+  /* Linhas alternadas (efeito zebra) */
+  tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: #f1f1f1;
+  }
+</style>
+<table>
+  <thead>
+    <tr>
+      <th>Parameter</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>value</td>
+      <td>The JavaScript value to convert.</td>
+    </tr>
+    <tr>
+      <td>replacer</td>
+      <td>An optional function or array that selects or transforms values.</td>
+    </tr>
+    <tr>
+      <td>space</td>
+      <td>An optional number or string used to indent the JSON text.</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Convertendo um objeto</h3>
+<h3>Exemplo</h3>
+<p>Converter um objeto JavaScript em texto JSON.</p>
+<style>
+  .code-box {
+    background-color: #ffffff;
+    border: 1px solid #e7e9eb;
+    border-left: 4px solid #04AA6D;
+    padding: 15px 20px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #000000;
+    margin: 20px 0;
+  }
+
+  .indent {
+    padding-left: 20px;
+  }
+
+  .comment {
+    color: #708090; /* Cinza para comentários */
+  }
+
+  .keyword {
+    color: #005cc5; /* Azul para 'const' */
+  }
+
+  .string {
+    color: #22863a; /* Verde para textos entre aspas */
+  }
+
+  .number {
+    color: #905; /* Vinho para o número 30 */
+  }
+</style>
+ <div class="code-box">
+  <span class="comment">// Create a JavaScript object</span><br>
+  <span class="keyword">const</span> person = {<br>
+  <div class="indent">
+    name: <span class="string">"John"</span>,<br>
+    age: <span class="number">30</span>,<br>
+    city: <span class="string">"New York"</span>
+  </div>
+  };<br><br>
+  <span class="comment">// Convert the object to a JSON text</span><br>
+  <span class="keyword">const</span> text = JSON.stringify(person);
+</div> 
+<h3>Convertendo outros valores</h3>
+<p>JSON.stringify() pode converter todos os valores JavaScript que o JSON suporta.</p> 
+    <style>
+  table {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    border: 1px solid #dddddd;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 12px 15px;
+    border-bottom: 1px solid #dddddd;
+  }
+
+  /* Cabeçalho cinza */
+  thead tr {
+    background-color: #e7e9eb;
+    color: #000000;
+  }
+
+  /* Linhas alternadas (efeito zebra) */
+  tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: #f1f1f1;
+  }
+</style>
+<table>
+  <thead>
+    <tr>
+      <th>JavaScript Value</th>
+      <th>JSON Text</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>String</td>
+      <td>"John"</td>
+    </tr>
+    <tr>
+      <td>Number</td>
+      <td>42</td>
+    </tr>
+    <tr>
+      <td>Boolean</td>
+      <td>true</td>
+    </tr>
+    <tr>
+      <td>null</td>
+      <td>null</td>
+    </tr>
+    <tr>
+      <td>Object</td>
+      <td>{"name":"John","age":30,"city":"New York"}</td>
+    </tr>
+    <tr>
+      <td>Array</td>
+      <td>["Ford","Volvo","BMW"]</td>
+    </tr>
+  </tbody>
+</table>    
+<h3>Exemplo</h3>
+<style>
+  .code-box {
+    background-color: #ffffff;
+    border: 1px solid #e7e9eb;
+    border-left: 4px solid #04AA6D;
+    padding: 15px 20px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #000000;
+    margin: 20px 0;
+  }
+
+  .string {
+    color: #22863a; /* Verde para textos entre aspas */
+  }
+
+  .number {
+    color: #905; /* Vinho para números e Infinity */
+  }
+
+  .keyword {
+    color: #005cc5; /* Azul para true, false, null, NaN, undefined */
+  }
+
+  .comment {
+    color: #708090; /* Cinza para comentários */
+  }
+</style>
+<div class="code-box">
+  JSON.stringify(<span class="string">"John"</span>);<br>
+  JSON.stringify(<span class="number">42</span>);<br>
+  JSON.stringify(<span class="keyword">false</span>);<br>
+  JSON.stringify(Boolean(<span class="number">0</span>));<br>
+  JSON.stringify(<span class="keyword">true</span>);<br>
+  JSON.stringify(Boolean(<span class="number">1</span>));<br><br>
+  <span class="comment">// These return "null"</span><br>
+  JSON.stringify(<span class="keyword">null</span>);<br>
+  JSON.stringify(<span class="keyword">NaN</span>);<br>
+  JSON.stringify(<span class="number">Infinity</span>);<br><br>
+  <span class="comment">// This returns undefined (not JSON text)</span><br>
+  JSON.stringify(<span class="keyword">undefined</span>);
+</div>
+<a href="https://www.w3schools.com/js/js_json_stringify.asp">Tecnoblog</a>
+        </main>
+    </div>
+   
+</body>
+</html>
